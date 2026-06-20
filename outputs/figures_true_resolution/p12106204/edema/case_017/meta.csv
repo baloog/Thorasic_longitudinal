@@ -1,0 +1,2 @@
+subject_id,disease,p_first,p_last_avg_lastk,delta,first_img,last_img
+12106204,edema,0.3943187,0.0150161779999999,-0.379302522,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p12\p12106204\s50273326\bbed181b-f8ccd03b-50e51ff1-7f2db3d1-8750e158.jpg,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p12\p12106204\s59435107\80034ef9-f086eca2-2348de31-0fe80d90-0f304bae.jpg

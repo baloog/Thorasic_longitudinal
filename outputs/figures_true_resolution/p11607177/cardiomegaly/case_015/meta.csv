@@ -1,0 +1,2 @@
+subject_id,disease,p_first,p_last_avg_lastk,delta,first_img,last_img
+11607177,cardiomegaly,0.6837,0.292031035,-0.391668965,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p11\p11607177\s57488954\b2fbc14f-b6634c8c-896e80a3-cd56913e-09895467.jpg,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p11\p11607177\s51965882\5de5d91e-c0044d28-970b549f-9f409a03-c3585640.jpg

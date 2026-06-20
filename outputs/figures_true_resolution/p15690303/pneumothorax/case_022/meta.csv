@@ -1,0 +1,2 @@
+subject_id,disease,p_first,p_last_avg_lastk,delta,first_img,last_img
+15690303,pneumothorax,0.33682227,0.011052722,-0.3257695479999999,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p15\p15690303\s54631630\5d3ea49d-9b90842f-9036e977-e25f0385-8804b2ac.jpg,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p15\p15690303\s59765363\b36396b8-b8d7f397-28c74aad-c69f5c74-c6f67fd1.jpg

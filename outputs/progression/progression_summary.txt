@@ -1,0 +1,29 @@
+Input: F:\PythonProject\thorasic_longitudinal_0\outputs\splits\test.csv
+Patients in input: 2,201
+Studies analyzed (after collapse): 6,976
+
+Disease→Normal rows: 305
+Normal→Disease rows: 352
+Fluctuating rows: 759
+
+Disease→Normal by disease:
+disease
+effusion         68
+pneumonia        54
+edema            52
+cardiomegaly     34
+lung_opacity     34
+atelectasis      27
+pneumothorax     24
+consolidation    12
+
+Normal→Disease by disease:
+disease
+effusion         98
+edema            55
+pneumonia        52
+atelectasis      45
+lung_opacity     43
+consolidation    31
+cardiomegaly     20
+pneumothorax      8

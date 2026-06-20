@@ -1,0 +1,2 @@
+subject_id,disease,p_first,p_last_avg_lastk,delta,first_img,last_img
+12698967,lung_opacity,0.45475268,0.13701079,-0.31774189,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p12\p12698967\s56446539\acdf96ee-04a4e5df-efb05690-dfbef41c-4a8c7437.jpg,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p12\p12698967\s55190604\336ab7c2-339b0642-83f6e608-74eae4dd-8fc67acb.jpg

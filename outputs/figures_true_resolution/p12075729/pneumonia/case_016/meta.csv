@@ -1,0 +1,2 @@
+subject_id,disease,p_first,p_last_avg_lastk,delta,first_img,last_img
+12075729,pneumonia,0.6628607,0.2822826625,-0.3805780374999999,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p12\p12075729\s50877298\13415d14-f190b90d-7ffbb1fa-d3b0d5a1-98427218.jpg,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p12\p12075729\s51753811\eb95a6d6-7a0d60b8-a29aa6b6-e8b17af0-4ef14878.jpg

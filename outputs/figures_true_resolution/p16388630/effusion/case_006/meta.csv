@@ -1,0 +1,2 @@
+subject_id,disease,p_first,p_last_avg_lastk,delta,first_img,last_img
+16388630,effusion,0.59631807,0.149418255,-0.446899815,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p16\p16388630\s56085427\8af1db29-c0b32c3d-b52188cc-4a1accac-3600aa58.jpg,F:\Datasets\mimic_cxr_dataset\mimic-cxr-dataset\official_data_iccv_final\files\p16\p16388630\s51010139\07bdcc7f-e7f50dfd-af20e2f0-23272c4b-0ddea112.jpg

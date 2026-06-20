@@ -1,0 +1,15 @@
+target_diseases:
+  - effusion
+  - atelectasis
+  - lung_opacity
+  - edema
+  - cardiomegaly
+  - pneumonia
+  - consolidation
+  - pneumothorax
+
+# how to treat uncertainty from reports:
+# -1 = uncertain. We'll ignore uncertain rows for that disease during training.
+uncertain_value: -1
+present_value: 1
+absent_value: 0
